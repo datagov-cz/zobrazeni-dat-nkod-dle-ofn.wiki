@@ -1,3 +1,1 @@
-# Programátorská dokumentace
-
 Bude zde
