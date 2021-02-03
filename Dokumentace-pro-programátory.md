@@ -1,8 +1,11 @@
-Aplikace se skládá ze 3 souborů, jeden, `index.ts` slouží jako entry point pro soubory `browser.ts` a `demo.ts`, další mohou být přidány podobným způsobem.
+Kód je napsán v jazyce [TypeScript](https://en.wikipedia.org/wiki/TypeScript), který se [transpiluje](https://cs.wikipedia.org/wiki/Transpiler) do [JavaScriptu](https://cs.wikipedia.org/wiki/JavaScript). Aplikace se skládá ze 3 souborů, jeden, `[index.ts](https://github.com/opendata-mvcr/zobrazeni-dat-nkod-dle-ofn/blob/main/src/index.ts)` slouží jako entry point pro soubory `browser.ts` a `demo.ts`, další mohou být přidány podobným způsobem.
 
 Obě aplikace využívají tyto knihovny:
 * [datatables.net](https://datatables.net/) - zobrazení dat do tabulky
 * [sparql-http-client](https://www.npmjs.com/package/sparql-http-client) - čtení dat ze SPARQL rozhraní
 
-Typescript a použití knihovny využívají [reaktivní programování](https://en.wikipedia.org/wiki/Reactive_programming) nebo, jinými slovy, [asynchronní programování](https://en.wikipedia.org/wiki/Asynchrony_(computer_programming)) a to prostřednictvím konstrukcí [async/await](https://en.wikipedia.org/wiki/Async/await) a využítí [promise](https://en.wikipedia.org/wiki/Futures_and_promises).
+TypeScript a použití knihovny využívají [reaktivní programování](https://en.wikipedia.org/wiki/Reactive_programming) nebo, jinými slovy, [asynchronní programování](https://en.wikipedia.org/wiki/Asynchrony_(computer_programming)) a to prostřednictvím konstrukcí [async/await](https://en.wikipedia.org/wiki/Async/await) a využítí [promise](https://en.wikipedia.org/wiki/Futures_and_promises).
+
+## Programátorská rozhodnutí
+* pro vykreslování HTML obsahu z aplikace jsou vytvořeny jednoduché metody, v případě 
 
