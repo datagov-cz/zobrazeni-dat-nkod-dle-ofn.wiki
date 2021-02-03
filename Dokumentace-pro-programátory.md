@@ -1,4 +1,4 @@
-Kód je napsán v jazyce [TypeScript](https://en.wikipedia.org/wiki/TypeScript), který se [transpiluje](https://cs.wikipedia.org/wiki/Transpiler) do [JavaScriptu](https://cs.wikipedia.org/wiki/JavaScript). Aplikace se skládá ze 3 souborů, jeden, [`index.ts`](https://github.com/opendata-mvcr/zobrazeni-dat-nkod-dle-ofn/blob/main/src/index.ts) slouží jako entry point pro soubory `browser.ts` a `demo.ts`, další mohou být přidány podobným způsobem.
+Kód je napsán v jazyce [TypeScript](https://en.wikipedia.org/wiki/TypeScript), který se [transpiluje](https://cs.wikipedia.org/wiki/Transpiler) do [JavaScriptu](https://cs.wikipedia.org/wiki/JavaScript). Aplikace se skládá ze 3 souborů, jeden, [`index.ts`](https://github.com/opendata-mvcr/zobrazeni-dat-nkod-dle-ofn/blob/main/src/index.ts) slouží jako entry point pro soubory `[browser.ts](https://github.com/opendata-mvcr/zobrazeni-dat-nkod-dle-ofn/blob/main/src/browser.ts)` a [`demo.ts`](https://github.com/opendata-mvcr/zobrazeni-dat-nkod-dle-ofn/blob/main/src/demo.ts), další mohou být přidány podobným způsobem.
 
 Obě aplikace využívají tyto knihovny:
 * [datatables.net](https://datatables.net/) - zobrazení dat do tabulky
