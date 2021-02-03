@@ -8,5 +8,10 @@ Obě aplikace využívají tyto knihovny:
 TypeScript a použití knihovny využívají [reaktivní programování](https://en.wikipedia.org/wiki/Reactive_programming) nebo, jinými slovy, [asynchronní programování](https://en.wikipedia.org/wiki/Asynchrony_(computer_programming)) a to prostřednictvím konstrukcí [async/await](https://en.wikipedia.org/wiki/Async/await) a využítí [promise](https://en.wikipedia.org/wiki/Futures_and_promises).
 
 ## Programátorská rozhodnutí
-* pro vykreslování HTML obsahu z aplikace jsou vytvořeny jednoduché metody, v případě 
+* pro vykreslování HTML obsahu z aplikace jsou vytvořeny jednoduché metody, v případě složitějších dat či struktur by bylo možné použít specializovanější knihovnu, jako třeba [vue.js](https://vuejs.org/).
 
+### demo.ts
+* pro vykreslení dat ze SPARQLje předána funkce [useData](https://github.com/opendata-mvcr/zobrazeni-dat-nkod-dle-ofn/blob/54080fed6d6976295c3fa4ca4b8ca4b42b4f7f9b/src/demo.ts#L59), která je využita, jakmile jsou v průběhu zpracování nějaká data získána v asynchronním čtení vzdálených zdrojů (URL, URL odkazované těmi URL)
+
+### browser.ts
+* pro zobrazení dat je využita funkce [valueRenderer](https://github.com/opendata-mvcr/zobrazeni-dat-nkod-dle-ofn/blob/54080fed6d6976295c3fa4ca4b8ca4b42b4f7f9b/src/browser.ts#L107), která je použita pro transformaci dat ze SPARQL, a převedena do formy tabulky
