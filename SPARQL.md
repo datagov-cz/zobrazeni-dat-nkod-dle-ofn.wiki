@@ -1,0 +1,1 @@
+Jak psát dotazy ve SPARQL
