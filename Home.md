@@ -4,4 +4,4 @@ Cílem je zpřístupnit
 * ukázkové aplikace [opendata-mvcr.github.io/zobrazeni-dat-nkod-dle-ofn](https://opendata-mvcr.github.io/zobrazeni-dat-nkod-dle-ofn/)
   * [readme](https://github.com/opendata-mvcr/zobrazeni-dat-nkod-dle-ofn/blob/main/README.md) - jak zprovoznit lokálně aplikaci, význam konfigurace
 * [Dokumentace pro programátory](Dokumentace-pro-program%C3%A1tory) - o použitých technologiích, knihovnách, možné alternativy
-* [Psaní dotazů v jazyce SPARQL](SPARQL)
+* Získávání dat - [SPARQL](SPARQL)
