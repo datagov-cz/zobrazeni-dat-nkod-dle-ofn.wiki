@@ -1,6 +1,5 @@
 Jak psát dotazy ve SPARQL pro NKOD
 
-Je dobré se seznámit s filosofií i strukturou otevřených dat (OD) a způsobem přístupu k nim.
 ### Zdroje na internetu
 * [Otevřená data (Wikipedie)](https://cs.wikipedia.org/wiki/Otev%C5%99en%C3%A1_data) jsou informace a data zveřejněná na internetu, která jsou úplná, snadno dostupná, strojově čitelná, používající standardy s volně dostupnou specifikací, zpřístupněná za jasně definovaných podmínek užití dat s minimem omezení a dostupná uživatelům při vynaložení minima možných nákladů. Jedná se například o jízdní řády, příjmy států, rozpočty, databáze, seznam poskytovatelů sociálních služeb, kalendář ministra nebo měření čistoty ovzduší. Pocházejí z univerzit, nevládních organizací, soukromých firem nebo veřejné správy.
 * Propojená data [Linked data (anglicky)](https://en.wikipedia.org/wiki/Linked_data) - způsob reprezentace otevřených dat ve strojově čitelném formátu. Využívá technologie známe z prostředí WWW (World Wide Web) - protokol [HTTP](https://cs.wikipedia.org/wiki/Hypertext_Transfer_Protocol)/[HTTPS](https://cs.wikipedia.org/wiki/HTTPS), [URL](https://cs.wikipedia.org/wiki/Uniform_Resource_Locator)/[URI](https://cs.wikipedia.org/wiki/Uniform_Resource_Identifier), RDF (vizte dále). 
