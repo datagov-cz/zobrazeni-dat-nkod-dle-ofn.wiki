@@ -1,1 +1,11 @@
-Jak psát dotazy ve SPARQL
+Jak psát dotazy ve SPARQL pro NKOD
+
+Je dobré se seznámit s filosofií i strukturou otevřených dat (OD) a způsobem přístupu k nim.
+### Zdroje na internetu
+* [Otevřená data (Wikipedie)](https://cs.wikipedia.org/wiki/Otev%C5%99en%C3%A1_data) jsou informace a data zveřejněná na internetu, která jsou úplná, snadno dostupná, strojově čitelná, používající standardy s volně dostupnou specifikací, zpřístupněná za jasně definovaných podmínek užití dat s minimem omezení a dostupná uživatelům při vynaložení minima možných nákladů. Jedná se například o jízdní řády, příjmy států, rozpočty, databáze, seznam poskytovatelů sociálních služeb, kalendář ministra nebo měření čistoty ovzduší. Pocházejí z univerzit, nevládních organizací, soukromých firem nebo veřejné správy.
+* Propojená data [Linked data (anglicky)](https://en.wikipedia.org/wiki/Linked_data) - způsob reprezentace otevřených dat ve strojově čitelném formátu. Využívá technologie známe z prostředí WWW (World Wide Web) - protokol [HTTP](https://cs.wikipedia.org/wiki/Hypertext_Transfer_Protocol)/[HTTPS](https://cs.wikipedia.org/wiki/HTTPS), [URL](https://cs.wikipedia.org/wiki/Uniform_Resource_Locator)/[URI](https://cs.wikipedia.org/wiki/Uniform_Resource_Identifier), RDF (vizte dále). 
+* [RDF (Resource Description Framework)](https://cs.wikipedia.org/wiki/Resource_Description_Framework) - česky systém popisu zdrojů, je rodina specifikací vypracovaných organizací World Wide Web Consortium (W3C), původně navržených jako model metadat. Používá se jako obecná metoda pro modelování informací v různých syntaxích. Jde o obecný rámec dat, která popisují zdrojový dokument tak, že je jeho popis čitelný jak lidsky, tak strojově. RDF je standardizovaný formát, který umožňuje vyjadřovat popisné informace o WWW zdrojích. Zároveň je to i formát grafový, takže veškerá data v RDF lze zapsat pomocí grafu s orientovanými hranami, které je možné zapsat jako množinu trojic.
+* [NSWI144 Data na Webu - přednáška z VŠ](https://www.youtube.com/playlist?list=PLVNPGcDPZ_ttKREEcH74HU8WW8EY6YOBi)
+* [NKOD - Národní katalog otevřených dat](https://opendata.gov.cz/informace:start) - Národní katalog otevřených dat veřejné správy ČR (dále „NKOD“) (https://data.gov.cz) je centrálním katalogem otevřených dat v ČR. NKOD obsahuje katalogizační záznamy o datových sadách zveřejněných jednotlivými subjekty veřejné správy ČR, včetně odkazů ke stažení dat, která jsou uložena na webu příslušného Poskytovatele dat. 
+### Vybrané katalogy a predikáty
+### Jak stavět dotaz
